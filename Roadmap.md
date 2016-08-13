@@ -20,6 +20,7 @@
 - [x] Publish on npm
 - [x] SASS extension
 - [ ] SASS auto-prefixer
+- [ ] Better version control in source files
 
 ## Tests
 - [ ] Auto-Watch server
