@@ -34,7 +34,8 @@
 ## Documentation
 - [ ] Changelog
 - [ ] Demo
-- [ ] JSDocs
+- [ ] ESDoc integration
+- [ ] Document source code
 - [x] Roadmap
 - [ ] Website
 - [ ] Wiki
