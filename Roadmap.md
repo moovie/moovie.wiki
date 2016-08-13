@@ -1,0 +1,39 @@
+## Features
+- [ ] ARIA attributes/roles
+- [ ] Context menu
+- [x] Embedded playlists
+- [ ] External playlists (JSON)
+- [x] Fullscreen
+- [ ] Keyboard control
+- [ ] Local storage
+- [ ] Polyfill fullscreen spec (W3C)
+- [ ] Polyfill `<track>` spec (W3C)
+- [ ] Polyfill `<video>` spec (W3C)
+- [ ] Remove reliance on MooTools More
+- [ ] Semantic markup
+- [x] Subtitles/Captions
+- [ ] SVG icons
+
+## Build/Publishing
+- [ ] ES6 compiler/modules
+- [ ] Publish on Bower
+- [x] Publish on npm
+- [x] SASS extension
+- [ ] SASS auto-prefixer
+
+## Tests
+- [ ] Auto-Watch server
+- [ ] CodeClimate integration
+- [ ] Code coverage (70% or higher)
+- [x] ESLint integration
+- [ ] ESLint (style guide)
+- [x] Karma test runner
+- [ ] SauceLabs integration
+- [x] Travis CI
+
+## Documentation
+- [ ] Demo
+- [ ] JSDocs
+- [x] Roadmap
+- [ ] Website
+- [ ] Wiki
