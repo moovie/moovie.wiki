@@ -32,8 +32,13 @@
 - [x] Travis CI
 
 ## Documentation
+- [ ] Changelog
 - [ ] Demo
 - [ ] JSDocs
 - [x] Roadmap
 - [ ] Website
 - [ ] Wiki
+
+## Releases
+- [ ] v0.5.0 (beta)
+- [ ] v1.0.0 (stable)
