@@ -16,7 +16,7 @@
 
 ## Build/Publishing
 - [x] ES6 compiler/modules
-- [ ] Publish on Bower
+- [x] Publish on Bower
 - [x] Publish on npm
 - [x] SASS extension
 - [ ] SASS auto-prefixer
