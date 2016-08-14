@@ -15,7 +15,7 @@
 - [ ] SVG icons
 
 ## Build/Publishing
-- [ ] ES6 compiler/modules
+- [x] ES6 compiler/modules
 - [ ] Publish on Bower
 - [x] Publish on npm
 - [x] SASS extension
