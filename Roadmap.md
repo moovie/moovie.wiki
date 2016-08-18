@@ -1,38 +1,49 @@
-## Features
-- [ ] ARIA attributes/roles
+## v2.0.0
+
+### Features
 - [ ] Context menu
-- [x] Embedded playlists
-- [ ] External playlists (JSON)
-- [x] Fullscreen
 - [ ] Keyboard control
 - [ ] Local storage
+- [ ] External playlists (JSON)
+- [ ] Better icons
+
+## v1.0.0
+
+### Features
+- [ ] ARIA attributes/roles
+- [x] Embedded playlists
+- [x] Fullscreen
 - [ ] Polyfill fullscreen spec (W3C)
 - [ ] Polyfill `<track>` spec (W3C)
 - [ ] Polyfill `<video>` spec (W3C)
 - [ ] Remove reliance on MooTools More
 - [ ] Semantic markup
 - [x] Subtitles/Captions
-- [ ] SVG icons
 
-## Build/Publishing
+### Building/Publishing
 - [x] ES6 compiler/modules
 - [x] Publish on Bower
 - [x] Publish on npm
-- [x] SASS extension
+- [x] SASS modules
 - [ ] SASS auto-prefixer
 - [ ] Better version control in source files
+- [ ] Auto publish to npm on successful builds
+- [ ] Auto semantic GitHub releases (with changelog)
+- [ ] Auto build src on changes
+- [ ] Stop publish/release if coverage percentage fails
 
-## Tests
-- [ ] Auto-Watch server
+### Tests
+- [x] Auto-Watch test server (inc. auto building tests)
 - [ ] CodeClimate integration
-- [ ] Code coverage (70% or higher)
+- [ ] Code coverage integration
 - [x] ESLint integration
-- [ ] ESLint (style guide)
+- [ ] ESLint create a style guide (or use one)
+- [ ] ESLint enforce the style guide
 - [x] Karma test runner
 - [ ] SauceLabs integration
 - [x] Travis CI
 
-## Documentation
+### Documentation
 - [ ] Changelog
 - [ ] Demo
 - [ ] ESDoc integration
@@ -40,7 +51,3 @@
 - [x] Roadmap
 - [ ] Website
 - [ ] Wiki
-
-## Releases
-- [ ] v0.5.0 (beta)
-- [ ] v1.0.0 (stable)
