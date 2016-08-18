@@ -31,6 +31,7 @@
 - [x] Auto semantic GitHub releases (with changelog)
 - [ ] Auto build src on changes
 - [ ] Stop publish/release if coverage percentage fails
+- [ ] Minified releases
 
 ### Tests
 - [x] Auto-Watch test server (inc. auto building tests)
