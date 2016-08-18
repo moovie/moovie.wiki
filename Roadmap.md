@@ -27,8 +27,8 @@
 - [x] SASS modules
 - [ ] SASS auto-prefixer
 - [ ] Better version control in source files
-- [ ] Auto publish to npm on successful builds
-- [ ] Auto semantic GitHub releases (with changelog)
+- [x] Auto publish to npm on successful builds
+- [x] Auto semantic GitHub releases (with changelog)
 - [ ] Auto build src on changes
 - [ ] Stop publish/release if coverage percentage fails
 
