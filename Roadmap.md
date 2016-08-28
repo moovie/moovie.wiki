@@ -6,6 +6,8 @@
 - [ ] Local storage
 - [ ] External playlists (JSON)
 - [ ] Better icons
+- [ ] HLS / DASH
+- [ ] Tabbed panels (about, shortcuts, info, etc...)
 
 ## v1.0.0
 
@@ -16,7 +18,7 @@
 - [ ] Polyfill fullscreen spec (W3C)
 - [ ] Polyfill `<track>` spec (W3C)
 - [ ] Polyfill `<video>` spec (W3C)
-- [ ] Remove reliance on MooTools More
+- [x] Remove reliance on MooTools More
 - [ ] Semantic markup
 - [x] Subtitles/Captions
 
