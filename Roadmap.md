@@ -9,6 +9,9 @@
 - [ ] HLS / DASH
 - [ ] Tabbed panels (about, shortcuts, info, etc...)
 
+### Build
+- [ ] Maybe change test runner from Karma to [AVA](https://github.com/avajs/ava).
+
 ## v1.0.0
 
 ### Features
