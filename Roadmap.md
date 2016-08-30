@@ -57,3 +57,6 @@
 - [x] Roadmap
 - [ ] Website
 - [ ] Wiki
+- [ ] Refactor CONTRIBUTING.md
+- [ ] Create a pull request template
+- [ ] Create an issues template
