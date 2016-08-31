@@ -8,9 +8,10 @@
 - [ ] Better icons
 - [ ] HLS / DASH
 - [ ] Tabbed panels (about, shortcuts, info, etc...)
+- [ ] Microdata/itemprop markup
 
 ### Build
-- [ ] Maybe change test runner from Karma to [AVA](https://github.com/avajs/ava).
+- [ ] Maybe change test runner from Karma to [AVA](https://github.com/avajs/ava)
 
 ## v1.0.0
 
@@ -18,7 +19,7 @@
 - [ ] ARIA attributes/roles
 - [x] Embedded playlists
 - [x] Fullscreen
-- [ ] Polyfill fullscreen spec (W3C)
+- [x] Polyfill fullscreen spec (W3C)
 - [ ] Polyfill `<track>` spec (W3C)
 - [ ] Polyfill `<video>` spec (W3C)
 - [x] Remove reliance on MooTools More
@@ -30,13 +31,13 @@
 - [x] Publish on Bower
 - [x] Publish on npm
 - [x] SASS modules
-- [ ] SASS auto-prefixer
-- [ ] Better version control in source files
+- [x] SASS auto-prefixer
+- [x] Better version control in source files
 - [x] Auto publish to npm on successful builds
 - [x] Auto semantic GitHub releases (with changelog)
-- [ ] Auto build src on changes
+- [x] Auto build src on changes
 - [ ] Stop publish/release if coverage percentage fails
-- [ ] Minified releases
+- [x] Minified releases
 
 ### Tests
 - [x] Auto-Watch test server (inc. auto building tests)
@@ -57,7 +58,7 @@
 - [x] Roadmap
 - [ ] Website
 - [ ] Wiki
-- [ ] Refactor CONTRIBUTING.md
+- [x] Refactor CONTRIBUTING.md
 - [ ] Create a pull request template
 - [ ] Create an issues template
 - [ ] Add CONTRIBUTORS.md
