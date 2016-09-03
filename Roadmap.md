@@ -29,6 +29,7 @@
 - [x] Remove reliance on MooTools More
 - [ ] Semantic markup
 - [x] Subtitles/Captions
+- [ ] Support multiple sources
 
 ### Building/Publishing
 - [x] ES6 compiler/modules
