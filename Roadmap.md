@@ -1,14 +1,18 @@
 ## v2.0.0
 
 ### Features
+- [ ] Load text tracks automatically from OpenSubtitles
 - [ ] Context menu
 - [ ] Keyboard control
 - [ ] Local storage
 - [ ] External playlists (JSON)
+- [ ] Support pulling video info from IMDB
 - [ ] Better icons
 - [ ] HLS / DASH
 - [ ] Tabbed panels (about, shortcuts, info, etc...)
 - [ ] Microdata/itemprop markup
+- [ ] Mobile/touch support
+- [ ] Playlist markup template support
 
 ### Build
 - [ ] Maybe change test runner from Karma to [AVA](https://github.com/avajs/ava)
