@@ -13,6 +13,7 @@
 - [ ] Microdata/itemprop markup
 - [ ] Mobile/touch support
 - [ ] Playlist markup template support
+- [ ] Support for video's `crossorigin` attribute
 
 ### Build
 - [ ] Maybe change test runner from Karma to [AVA](https://github.com/avajs/ava)
